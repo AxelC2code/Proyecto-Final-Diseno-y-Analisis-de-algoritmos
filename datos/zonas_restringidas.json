@@ -1,0 +1,38 @@
+{
+  "_descripcion": "Zonas donde NO se permite instalar antenas en el modelo. Polígonos simplificados (lat, lon). 'sin_demanda' = true indica que tampoco hay población que cubrir dentro de la zona.",
+  "zonas": [
+    {
+      "nombre": "Complejo Arqueológico Chan Chan",
+      "tipo": "patrimonio",
+      "sin_demanda": true,
+      "justificacion": "Zona intangible protegida por la Ley 28296 (Patrimonio Cultural). Patrimonio Mundial UNESCO (1986): centro -8.108, -79.075; área 1,414.57 ha. Modelado como rectángulo de 4.2 km x 3.37 km (14.15 km²).",
+      "fuentes": ["https://whc.unesco.org/en/list/366", "https://www.gob.pe/institucion/cultura/noticias/1387293-ministerio-de-cultura-recupera-area-ocupada-ilegalmente-en-zona-arqueologica-de-chan-chan"],
+      "poligono": [[-8.0928, -79.0941], [-8.0928, -79.0559], [-8.1232, -79.0559], [-8.1232, -79.0941]]
+    },
+    {
+      "nombre": "Huacas del Sol y de la Luna",
+      "tipo": "patrimonio",
+      "sin_demanda": true,
+      "justificacion": "Zona intangible (Ministerio de Cultura, DDC La Libertad). El sitio Cerro Blanco y Cerro Chico mide 432.96 ha; modelado como cuadrado de 2.08 km de lado centrado en la Huaca de la Luna (aprox. -8.134, -78.993).",
+      "fuentes": ["https://larepublica.pe/sociedad/2020/02/13/la-libertad-intervienen-obra-no-autorizada-en-huacas-del-sol-y-de-la-luna-lrnd", "https://andina.pe/agencia/noticia-la-libertad-desalojan-a-invasores-del-sitio-arqueologico-cerro-blanco-y-cerro-chico-844581.aspx"],
+      "poligono": [[-8.1246, -79.0024], [-8.1246, -78.9836], [-8.1434, -78.9836], [-8.1434, -79.0024]]
+    },
+    {
+      "nombre": "Centro Histórico (Zona Monumental)",
+      "tipo": "patrimonio",
+      "sin_demanda": false,
+      "justificacion": "Zona Monumental dentro de la Av. España. No existe una prohibición absoluta (Indecopi Res. 303-2018), pero la instalación requiere intervención del Ministerio de Cultura (Ley 29022 / DS 003-2015-MTC). SIMPLIFICACIÓN DEL MODELO: se prohíbe instalar; sus habitantes sí deben cubrirse. Modelado como octógono de radio 0.65 km.",
+      "fuentes": ["https://img.lpderecho.pe/wp-content/uploads/2021/07/Resolucion-303-2018-SEL-Indecopi-LP.pdf", "https://busquedas.elperuano.pe/normaslegales/aprueban-el-reglamento-de-la-ley-n-29022-ley-para-el-fort-decreto-supremo-n-003-2015-mtc-1226479-7/"],
+      "centro": [-8.1116, -79.0287],
+      "radio_km": 0.65
+    },
+    {
+      "nombre": "Océano Pacífico",
+      "tipo": "fisica",
+      "sin_demanda": true,
+      "justificacion": "Restricción física: no se instalan antenas en el mar ni hay población. Línea de costa aproximada de Huanchaco a Salaverry.",
+      "fuentes": [],
+      "poligono": [[-7.95, -79.20], [-8.00, -79.165], [-8.06, -79.130], [-8.080, -79.125], [-8.10, -79.105], [-8.13, -79.070], [-8.145, -79.055], [-8.19, -79.025], [-8.225, -78.985], [-8.30, -78.93], [-8.30, -79.20]]
+    }
+  ]
+}

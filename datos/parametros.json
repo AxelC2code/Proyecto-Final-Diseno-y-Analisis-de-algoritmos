@@ -1,0 +1,18 @@
+{
+  "_descripcion": "Parámetros base del modelo. Todo valor marcado como 'supuesto' puede cambiarse.",
+  "R_km": 1.0,
+  "_R_fuente": "4G urbano: radio medio ~0.9 km (2600 MHz) a ~1.8 km (1800 MHz) en campo abierto, menor en ciudad. https://bandaancha.eu/articulos/que-radio-cobertura-tienen-antenas-4g-10010",
+  "K": 8,
+  "_K_fuente": "Decisión de presupuesto (supuesto). Se analiza K = 1..25 en los experimentos.",
+  "paso_demanda_km": 0.4,
+  "_paso_demanda": "Supuesto: la población de cada distrito se reparte en una malla de puntos cada 400 m.",
+  "costo_equipo_usd": 75000,
+  "_costo_equipo_fuente": "Punto medio del rango US$ 50,000-100,000 por antena (OSIPTEL, vía Andina). https://andina.pe/ingles/noticia-peru-requiere-un-total-60000-antenas-para-mejorar-calidad-telecomunicaciones-861918.aspx",
+  "tipo_cambio": 3.70,
+  "_tipo_cambio": "Supuesto: soles por dólar; actualizar con el tipo de cambio del día (SBS).",
+  "costo_permisos_pen": 20435,
+  "_costo_permisos_fuente": "Promedio de exigencias municipales por antena (Indecopi 2014). https://www.telesemana.com/blog/2014/02/13/instalar-una-antena-en-peru-tiene-un-costo-adicional-de-us-7-146-por-exigencias-municipales/",
+  "recargo_cerca_patrimonio": 0.20,
+  "distancia_recargo_km": 0.5,
+  "_recargo": "Supuesto: +20% de costo si el sitio está a menos de 500 m de una zona patrimonial (trámites y mimetización, Anexo 2 del DS 003-2015-MTC)."
+}

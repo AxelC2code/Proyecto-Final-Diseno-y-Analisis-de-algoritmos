@@ -1,0 +1,18 @@
+{
+  "_descripcion": "Zonas de demanda de Trujillo Metropolitano. Centros aproximados (lat, lon) tomados de mapas públicos; radio_km = extensión urbana aproximada (supuesto del modelo). Población: estimación del Censo 2025 (INEI) publicada en citypopulation.de.",
+  "_fuente_poblacion": "https://www.citypopulation.de/en/peru/lalibertad/admin/1301__trujillo",
+  "origen": {"nombre": "Plaza de Armas de Trujillo", "lat": -8.1116, "lon": -79.0287},
+  "distritos": [
+    {"nombre": "Trujillo",             "poblacion": 307045, "sectores": [{"lat": -8.1120, "lon": -79.0300, "radio_km": 2.6, "fraccion": 1.0}]},
+    {"nombre": "La Esperanza",         "poblacion": 204746, "sectores": [{"lat": -8.0750, "lon": -79.0480, "radio_km": 1.8, "fraccion": 1.0}]},
+    {"nombre": "El Porvenir",          "poblacion": 113343, "sectores": [{"lat": -8.0800, "lon": -79.0030, "radio_km": 1.3, "fraccion": 1.0}]},
+    {"nombre": "Huanchaco",            "poblacion": 99367,  "sectores": [{"lat": -8.0790, "lon": -79.1180, "radio_km": 0.9, "fraccion": 0.4},
+                                                                         {"lat": -8.0450, "lon": -79.0750, "radio_km": 1.5, "fraccion": 0.6}]},
+    {"nombre": "Alto Trujillo",        "poblacion": 85323,  "sectores": [{"lat": -8.0620, "lon": -78.9880, "radio_km": 1.2, "fraccion": 1.0}]},
+    {"nombre": "Víctor Larco Herrera", "poblacion": 81901,  "sectores": [{"lat": -8.1350, "lon": -79.0500, "radio_km": 1.6, "fraccion": 1.0}]},
+    {"nombre": "Florencia de Mora",    "poblacion": 57225,  "sectores": [{"lat": -8.0820, "lon": -79.0240, "radio_km": 0.8, "fraccion": 1.0}]},
+    {"nombre": "Laredo",               "poblacion": 52834,  "sectores": [{"lat": -8.0900, "lon": -78.9580, "radio_km": 0.8, "fraccion": 1.0}]},
+    {"nombre": "Moche",                "poblacion": 49917,  "sectores": [{"lat": -8.1710, "lon": -79.0100, "radio_km": 1.0, "fraccion": 1.0}]},
+    {"nombre": "Salaverry",            "poblacion": 29110,  "sectores": [{"lat": -8.2240, "lon": -78.9780, "radio_km": 0.8, "fraccion": 1.0}]}
+  ]
+}
