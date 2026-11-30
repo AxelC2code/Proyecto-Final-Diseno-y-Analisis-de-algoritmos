@@ -1,0 +1,31 @@
+Figuras de demostración
+E1 · brecha voraz vs óptimo
+  Trujillo K=1: óptimo 58,389 voraz 58,389 (100.00 %) FB 0.1 ms  voraz 0.027 ms
+  Trujillo K=2: óptimo 115,974 voraz 115,974 (100.00 %) FB 2.5 ms  voraz 0.050 ms
+  Trujillo K=3: óptimo 166,745 voraz 166,745 (100.00 %) FB 52.3 ms  voraz 0.075 ms
+  Trujillo K=4: óptimo 214,732 voraz 214,732 (100.00 %) FB 725.1 ms  voraz 0.095 ms
+  Trujillo K=5: óptimo 260,668 voraz 260,668 (100.00 %) FB 7612.0 ms  voraz 0.116 ms
+  Trujillo K=6: óptimo 304,801 voraz 304,801 (100.00 %) FB 62547.0 ms  voraz 0.135 ms
+  sintéticas: {'casos': 600, 'voraz_optimo': 398, 'local_optimo': 513, 'voraz_peor': 86.87830205866278, 'local_peor': 91.54231424588217, 'voraz_prom': 98.91431266103613, 'local_prom': 99.67863085300158}
+  caso adverso: FB 100 voraz 80 local 100
+E2 · escalabilidad
+  m=   10: FB       0.63 ms  voraz    0.030 ms  local    0.068 ms  C(m,3)=120
+  m=   20: FB       5.93 ms  voraz    0.057 ms  local    0.130 ms  C(m,3)=1,140
+  m=   40: FB      51.04 ms  voraz    0.137 ms  local    0.258 ms  C(m,3)=9,880
+  m=   80: FB     423.97 ms  voraz    0.229 ms  local    0.509 ms  C(m,3)=82,160
+  m=  160: FB    3361.07 ms  voraz    0.441 ms  local    1.005 ms  C(m,3)=669,920
+  m=  320: FB        nan ms  voraz    0.882 ms  local    1.978 ms  C(m,3)=5,410,240
+  m=  640: FB        nan ms  voraz    1.814 ms  local    3.979 ms  C(m,3)=43,486,080
+  m= 1280: FB        nan ms  voraz    3.560 ms  local    7.855 ms  C(m,3)=348,706,560
+E3 · cobertura vs K
+  K=8 -> 36.30 %, 90 % con K=29, total con K=43
+E4 · sensibilidad a R
+  R=0.5: m=134 cobertura K=8 13.75 %  antenas p/ todo 123
+  R=1.0: m=47 cobertura K=8 36.30 %  antenas p/ todo 43
+  R=1.5: m=29 cobertura K=8 63.66 %  antenas p/ todo 26
+  R=2.0: m=19 cobertura K=8 65.46 %  antenas p/ todo 17
+E5 · panal hexagonal vs malla cuadrada
+  hex: candidatos 47, antenas p/ todo 43, redundancia 16.0 %
+  cuad: candidatos 65, antenas p/ todo 48, redundancia 43.6 %
+
+Listo en 150.6 s. Tablas en resultados/tablas, figuras en resultados/figuras.
